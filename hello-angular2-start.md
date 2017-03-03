@@ -1,0 +1,1 @@
+- a quick explain of hello: https://msdn.microsoft.com/zh-cn/magazine/mt793274.aspx 
